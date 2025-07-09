@@ -76,11 +76,9 @@ spec.types.ts
 .yarn-integrity
 
 # dotenv environment variable files
-.env
 .env.development.local
 .env.test.local
 .env.production.local
-.env.local
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -133,3 +131,4 @@ out
 
 .DS_Store
 dist/
+config.bat
